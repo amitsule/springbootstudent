@@ -1,0 +1,5 @@
+INSERT INTO student (id, name, age, dob, email) VALUES (1, 'Amit', '1974-05-07', 'amit@gmail.com');
+INSERT INTO student (id, name, age, dob, email) VALUES (2, 'Mayura', '1975-01-04', 'mayura@gmail.com');
+INSERT INTO student (id, name, age, dob, email) VALUES (3, 'Inika', '2006-08-31', 'inika@gmail.com');
+INSERT INTO student (id, name, age, dob, email) VALUES (4, 'Stella', '2006-04-27', 'stella@gmail.com');
+INSERT INTO student (id, name, age, dob, email) VALUES (5, 'Iva', '2006-05-27', 'iva@gmail.com');
